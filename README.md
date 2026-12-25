@@ -53,6 +53,13 @@ npm run build            # build de produção
 
 Os testes de navegador cobrem criação/desenho/recarga, páginas, formas, equações, gráficos, instrumentos, modelos, presentation, biblioteca, PDF real, imagem inválida, pastas, favoritos, duplicação, borracha por área, agrupamento, PNG, calculadora, laser/temporizador, backup e layout móvel. Os testes usam contextos isolados; não apagam os dados do navegador do usuário.
 
+## Publicação atual
+
+- GitHub: https://github.com/nick-dom/eduboard (público, branch `main`).
+- Vercel: https://eduboard-4w8qcyu5t-huskyn.vercel.app (projeto `huskyn/eduboard`).
+- O repositório GitHub está conectado ao projeto da Vercel para deploys automáticos.
+- A URL de produção mantém a proteção Standard Protection (SSO) da Vercel.
+
 ## Nuvem opcional (Upstash + Vercel)
 
 A sincronização é manual e opcional. Ela não é necessária para o uso local.
@@ -64,7 +71,7 @@ A sincronização é manual e opcional. Ela não é necessária para o uso local
    - `EDUBOARD_PASSWORD` (senha longa e exclusiva)
 3. Faça um novo deploy e abra **Nuvem** no app.
 
- Consulte `.env.example` para a forma local. As chaves ficam somente no servidor. Cada quadro pode ter até 4 MB na nuvem; use backup para quadros maiores. O teste automatizado verifica a mensagem honesta quando o serviço não está configurado; a conexão com um Upstash real não foi executada neste ambiente.
+Consulte `.env.example` para a forma local. As chaves ficam somente no servidor e nas variáveis secretas da Vercel; elas não são versionadas. Cada quadro pode ter até 4 MB na nuvem; use backup para quadros maiores. A conexão com o Upstash configurado foi validada com um comando `PING` respondido pelo Redis.
 
 ## Escopo e limites conhecidos
 
@@ -72,7 +79,7 @@ A sincronização é manual e opcional. Ela não é necessária para o uso local
 - A captura de tela é local e não é transmitida a outras pessoas. Permissão, hardware e navegador precisam ser testados no seu dispositivo.
 - A geometria oferece primitivas editáveis e medição; não é um CAD completo de construções automáticas.
 - O layout móvel foi testado em viewport, mas pinça, pressão e caneta digital precisam ser confirmados em um tablet físico.
-- O Upstash real e a publicação na Vercel dependem de configuração externa e não foram publicados aqui.
+- O Upstash foi configurado e testado, mas o uso em produção ainda deve ser validado pelo professor no próprio navegador.
 
 ## Estrutura
 
