@@ -56,7 +56,7 @@ Os testes de navegador cobrem criação/desenho/recarga, páginas, formas, equa�
 ## Publicação atual
 
 - GitHub: https://github.com/nick-dom/eduboard (público, branch `main`).
-- Vercel: https://eduboard-4w8qcyu5t-huskyn.vercel.app (projeto `huskyn/eduboard`).
+- Vercel: https://eduboard-gamma.vercel.app (projeto `huskyn/eduboard`).
 - O repositório GitHub está conectado ao projeto da Vercel para deploys automáticos.
 - A URL de produção mantém a proteção Standard Protection (SSO) da Vercel.
 
