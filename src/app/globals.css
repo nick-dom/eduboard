@@ -1,0 +1,11 @@
+@import "tailwindcss";
+:root { --bg:#F8FAFC; --card:#fff; --text:#1E293B; --muted:#64748B; --line:#E2E8F0; --soft:#DBEAFE; }
+.dark { --bg:#111827; --card:#1F2937; --text:#F1F5F9; --muted:#94A3B8; --line:#374151; --soft:#1E3A5F; color-scheme:dark; }
+@theme inline { --color-bg:var(--bg); --color-card:var(--card); --color-ink:var(--text); --color-muted:var(--muted); --color-line:var(--line); --color-soft:var(--soft); --color-brand:#2563EB; }
+body { background:var(--bg); color:var(--text); font-family:system-ui,sans-serif; }
+:focus-visible { outline:2px solid #3B82F6; outline-offset:2px; }
+@layer components {
+  .btn { @apply inline-flex items-center gap-2 rounded-lg border border-line bg-card px-3 py-2 text-sm hover:bg-soft cursor-pointer; }
+  .btn-primary { @apply border-brand bg-brand text-white hover:bg-blue-700; }
+  .grid-paper { background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px); background-size:24px 24px; }
+}
